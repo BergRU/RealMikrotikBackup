@@ -1,6 +1,6 @@
 # Real Mikrotik Backup System
 
-> **Форк.** Автор проекта — [AntonAndreevichMoroz](https://github.com/AntonAndreevichMoroz/RealMikrotikBackup). Автор форка раньше использовал эту систему.
+> **Форк.** Автор проекта — [AntonAndreevichMoroz](https://github.com/AntonAndreevichMoroz/RealMikrotikBackup). Это форк оригинального проекта.
 
 **Real Mikrotik Backup создаёт и хранит резервные копии оборудования MikroTik в одном месте.** Система показывает, что изменилось в конфигурации.
 
