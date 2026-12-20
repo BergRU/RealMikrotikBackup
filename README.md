@@ -1,6 +1,6 @@
 # Real Mikrotik Backup System
 
-> **Форк.** Автор проекта — [AntonAndreevichMoroz](https://github.com/AntonAndreevichMoroz/RealMikrotikBackup). Автор форка раньше использовал эту систему. Теперь он использует свою замену: HNM, переписанный с нуля на Python (закрытый репозиторий).
+> **Форк.** Автор проекта — [AntonAndreevichMoroz](https://github.com/AntonAndreevichMoroz/RealMikrotikBackup). Автор форка раньше использовал эту систему.
 
 **Real Mikrotik Backup создаёт и хранит резервные копии оборудования MikroTik в одном месте.** Система показывает, что изменилось в конфигурации.
 
